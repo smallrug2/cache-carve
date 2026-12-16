@@ -15,6 +15,8 @@ import argparse
 import sys
 from pathlib import Path
 
+__version__ = "1.1.0"
+
 JPEG_SOI = b"\xff\xd8\xff"
 JPEG_EOI = b"\xff\xd9"
 PNG_SIG = b"\x89PNG\r\n\x1a\n"
@@ -95,6 +97,7 @@ def carve_pngs(data: bytes, min_bytes: int):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Carve JPEG/PNG blobs from cache files.")
+    ap.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     ap.add_argument("--indir", default=default_indir(), help="input cache dir")
     ap.add_argument("--outdir", default=default_outdir(), help="output dir for carved images")
     ap.add_argument("--min-kb", type=float, default=50,
