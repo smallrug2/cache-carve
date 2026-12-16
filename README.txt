@@ -1,7 +1,6 @@
 ﻿========================================
 Cache File Image Carver (cache_carve.py)
 ========================================
-Coded by: Muse Spark (Meta AI assistant)
 Curated by: smallrug2
 License: MIT (see LICENSE file)
 
